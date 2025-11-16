@@ -44,11 +44,11 @@ function App() {
             pygeoapi Config Generator
           </a>
           <div className="navbar-nav ms-auto">
-            <a className="nav-link" href="https://github.com/your-repo/pygeoui" target="_blank" rel="noopener noreferrer">
+            <a className="nav-link" href="https://github.com/krishnaglodha/pygeoapiface" target="_blank" rel="noopener noreferrer">
               <i className="bi bi-github me-1"></i>
               Fork Repo
             </a>
-            <a className="nav-link" href="mailto:contact@example.com">
+            <a className="nav-link" href="mailto:krishna@rottengrapes.tech">
               <i className="bi bi-envelope me-1"></i>
               Contact Us
             </a>
