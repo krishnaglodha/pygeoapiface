@@ -1,6 +1,6 @@
-# PygeoAPI Config Generator
+# pygeoapi Config Generator
 
-A React + Bootstrap based application for managing PygeoAPI configuration files.
+A React + Bootstrap based application for managing pygeoapi configuration files.
 
 ## Features
 

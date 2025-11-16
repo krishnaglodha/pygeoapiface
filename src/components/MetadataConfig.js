@@ -32,7 +32,7 @@ function MetadataConfig({ data, onChange }) {
               <input 
                 type="text" 
                 className="form-control form-control-lg" 
-                placeholder="My PygeoAPI Service"
+                placeholder="My pygeoapi Service"
                 value={data.identification?.title || ''} 
                 onChange={(e) => handleChange('identification', 'title', e.target.value)}
               />

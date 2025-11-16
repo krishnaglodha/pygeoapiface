@@ -41,7 +41,7 @@ function App() {
         <div className="container">
           <a className="navbar-brand fw-bold" href="#">
             <i className="bi bi-gear-fill me-2"></i>
-            PygeoAPI Config Generator
+            pygeoapi Config Generator
           </a>
           <div className="navbar-nav ms-auto">
             <a className="nav-link" href="https://github.com/your-repo/pygeoui" target="_blank" rel="noopener noreferrer">
@@ -61,7 +61,7 @@ function App() {
           <div className="row justify-content-center">
             <div className="col-lg-8">
               <div className="text-center mb-5">
-                <h1 className="display-5 fw-bold text-primary mb-3">Welcome to PygeoAPI Config Generator</h1>
+                <h1 className="display-5 fw-bold text-primary mb-3">Welcome to pygeoapi Config Generator</h1>
                 <p className="lead text-muted">Upload your configuration file to get started with editing</p>
               </div>
               <FileUpload onFileUpload={handleFileUpload} />
@@ -72,7 +72,7 @@ function App() {
             <div className="d-flex justify-content-between align-items-center mb-4">
               <div>
                 <h2 className="text-primary mb-1">Configuration Editor</h2>
-                <p className="text-muted mb-0">Edit your PygeoAPI configuration settings</p>
+                <p className="text-muted mb-0">Edit your pygeoapi configuration settings</p>
               </div>
               <div className="btn-group">
                 <button className="btn btn-outline-secondary" onClick={handleReset}>
